@@ -7,13 +7,16 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "type-check": "tsc --noEmit",
+    "analyze": "npm run build && npx @next/bundle-analyzer",
+    "test": "echo \"No tests configured yet\" && exit 0"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/HackWidMaddy/legacymoodlesystem.git"
   },
-  "keywords": [],
+  "keywords": ["moodle", "lms", "education", "legacy", "admin", "nextjs", "typescript"],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
