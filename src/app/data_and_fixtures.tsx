@@ -47,7 +47,7 @@ export const sampleCourses: Course[] = [
   {
     id: "MATH201",
     name: "Calculus II",
-    description: "Advanced calculus topics and applications",
+    description: "Advanced casdsdlculus topics and applications",
     instructor: "Prof. Johnson",
     startDate: "2024-01-15",
     endDate: "2024-05-15",
@@ -57,7 +57,7 @@ export const sampleCourses: Course[] = [
   {
     id: "PHYS301",
     name: "Quantum Physics",
-    description: "Introduction to quantum mechanics and modern physics",
+    description: "Introduction to quantum sdsdsmechanics and modern physics",
     instructor: "Dr. Brown",
     startDate: "2024-01-15",
     endDate: "2024-05-15",
@@ -71,7 +71,7 @@ export const sampleStudents: Student[] = [
   {
     id: "STU001",
     name: "Alice Johnson",
-    email: "alice.johnson@university.edu",
+    email: "alice.johnson@universsdsdsdity.edu",
     enrollmentDate: "2023-09-01",
     courses: ["CS101", "MATH201"],
     grade: "A"
@@ -118,7 +118,7 @@ export const sampleAssignments: Assignment[] = [
     id: "ASS003",
     courseId: "PHYS301",
     title: "Quantum Mechanics Lab Report",
-    description: "Write a detailed report on the double-slit experiment",
+    description: "Write a detailgfdsadfged report on the double-slit experiment",
     dueDate: "2024-02-25",
     maxPoints: 150,
     submissions: 15
